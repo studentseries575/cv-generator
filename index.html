@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<!-- HTML5 document type -->
+
+<html lang="en">
+<!-- Language English set ki gayi hai -->
+
+<head>
+
+<!-- Character encoding -->
+<meta charset="UTF-8">
+
+<!-- Responsive design ke liye viewport -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Page ka title -->
+<title>Professional CV Generator</title>
+
+<!-- External CSS file -->
+<link rel="stylesheet" href="style.css">
+
+<!-- Bootstrap CSS for layout and styling -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome icons library -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- Library used to convert HTML to PDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<!-- Google font (Poppins) -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+
+<!-- ================= HEADER SECTION ================= -->
+
+<header class="header">
+
+<!-- Left side of header -->
+<div class="header-left">
+
+<!-- Resume icon -->
+<i class="fa-solid fa-file-lines"></i>
+
+<!-- Website title -->
+<h4>Professional CV Generator</h4>
+
+</div>
+
+<!-- Right side text -->
+<div class="header-right">
+<span>Create your resume instantly</span>
+</div>
+
+</header>
+
+
+
+<!-- ================= MAIN CONTAINER ================= -->
+
+<div class="container-fluid mt-4">
+
+<div class="row g-3">
+
+
+<!-- ================= LEFT SIDE FORM ================= -->
+
+<div class="col-lg-3">
+
+<div class="card-box">
+
+<!-- Form title -->
+<h5 class="mb-3">Enter Your Information</h5>
+
+
+<!-- -------- Personal Info Section -------- -->
+
+<h6 class="section-title">Personal Info</h6>
+
+<!-- Name input -->
+<input type="text" id="name" class="form-control mb-2" placeholder="Full Name">
+
+<!-- Email input -->
+<input type="email" id="email" class="form-control mb-2" placeholder="Email">
+
+<!-- Phone input -->
+<input type="text" id="phone" class="form-control mb-2" placeholder="Phone">
+
+<!-- Short summary -->
+<input type="text" id="summary" class="form-control mb-3" placeholder="Short Summary">
+
+<!-- Date of birth -->
+<input type="date" id="dob" class="form-control mb-2">
+
+<!-- Gender dropdown -->
+<select id="gender" class="form-control mb-2">
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+</select>
+
+<!-- Location input -->
+<input type="text" id="location" class="form-control mb-3" placeholder="Location">
+
+
+
+<!-- -------- Education Section -------- -->
+
+<h6 class="section-title">Education</h6>
+
+<!-- Degree -->
+<input type="text" id="degree" class="form-control mb-2" placeholder="Degree">
+
+<!-- University -->
+<input type="text" id="university" class="form-control mb-2" placeholder="University">
+
+<!-- Graduation year -->
+<input type="text" id="year" class="form-control mb-2" placeholder="Year">
+
+<!-- CGPA -->
+<input type="text" id="cgpa" class="form-control mb-3" placeholder="CGPA">
+
+
+
+<!-- -------- Work Experience Section -------- -->
+
+<h6 class="section-title">Work Experience</h6>
+
+<!-- Job title -->
+<input type="text" id="job" class="form-control mb-2" placeholder="Job Title">
+
+<!-- Company name -->
+<input type="text" id="company" class="form-control mb-2" placeholder="Company">
+
+<!-- Job duration -->
+<input type="text" id="duration" class="form-control mb-3" placeholder="Duration">
+
+
+
+<!-- -------- Projects Section -------- -->
+
+<h6 class="section-title">Projects</h6>
+
+<!-- Project name -->
+<input type="text" id="project" class="form-control mb-2" placeholder="Project Name">
+
+<!-- Project description -->
+<input type="text" id="projectDesc" class="form-control mb-3" placeholder="Project Description">
+
+
+
+<!-- -------- Skills Section -------- -->
+
+<h6 class="section-title">Skills</h6>
+
+<!-- Skill input and add button -->
+<div class="d-flex gap-2 mb-2">
+
+<input type="text" id="skillInput" class="form-control" placeholder="Enter skill">
+
+<!-- Button calling JavaScript function -->
+<button onclick="addSkill()" class="btn btn-primary">Add</button>
+
+</div>
+
+<!-- Skills list display area -->
+<div id="skillsList" class="mb-3"></div>
+
+
+
+<!-- -------- Upload Photo Section -------- -->
+
+<h6 class="section-title">Upload Photo</h6>
+
+<!-- Image file input -->
+<input type="file" id="imgInput" class="form-control mb-3">
+
+
+
+<!-- -------- Action Buttons -------- -->
+
+<!-- Generate CV -->
+<button onclick="generateCV()" class="btn btn-primary w-100 mb-2">
+Generate CV
+</button>
+
+<!-- Download Word -->
+<button onclick="downloadWord()" class="btn btn-success w-100 mb-2">
+Download Word
+</button>
+
+<!-- Download PDF -->
+<button onclick="downloadPDF()" class="btn btn-danger w-100">
+Download PDF
+</button>
+
+</div>
+
+</div>
+
+
+
+<!-- ================= CENTER CV PREVIEW ================= -->
+
+<div class="col-lg-6">
+
+<h5 class="mb-3">Select CV Template</h5>
+
+
+<!-- CV template selection cards -->
+<div class="template-row">
+
+<div class="template-card active" onclick="changeTemplate(1)">
+<img src="https://i.imgur.com/q1XK7qG.png">
+<p>Template 1</p>
+</div>
+
+<div class="template-card" onclick="changeTemplate(2)">
+<img src="https://i.imgur.com/9yHq1sT.png">
+<p>Template 2</p>
+</div>
+
+<div class="template-card" onclick="changeTemplate(3)">
+<img src="https://i.imgur.com/7lJ5h9C.png">
+<p>Template 3</p>
+</div>
+
+<div class="template-card" onclick="changeTemplate(4)">
+<img src="https://i.imgur.com/EyX9Y4g.png">
+<p>Template 4</p>
+</div>
+
+</div>
+
+
+
+<!-- ================= CV PREVIEW AREA ================= -->
+
+<div id="cvPreview" class="cv-card template1">
+
+<div class="cv-layout">
+
+
+<!-- LEFT SIDEBAR OF CV -->
+
+<div class="cv-left">
+
+<!-- Profile image -->
+<img id="cvImage" class="cv-img" src="https://i.imgur.com/3GvwNBf.png">
+
+<!-- Name -->
+<h2 id="cvName">Your Name</h2>
+
+<!-- Job title -->
+<p class="job" id="cvRole">Software Engineer</p>
+
+
+<!-- Contact info -->
+<div class="contact">
+
+<p>
+<i class="fa fa-envelope"></i>
+<span id="cvEmail">email@example.com</span>
+</p>
+
+<p>
+<i class="fa fa-phone"></i>
+<span id="cvPhone">+92 000000000</span>
+</p>
+
+<p>
+<i class="fa fa-location-dot"></i>
+<span id="cvLocation">Pakistan</span>
+</p>
+
+</div>
+
+<hr>
+
+<!-- Skills heading -->
+<h5>Skills</h5>
+
+<!-- Skills display -->
+<div id="cvSkills" class="skills"></div>
+
+</div>
+
+
+
+<!-- RIGHT CONTENT OF CV -->
+
+<div class="cv-right">
+
+<!-- Summary -->
+<h4>Summary</h4>
+<p id="cvSummary">Write your professional summary here.</p>
+
+<hr>
+
+<!-- Experience -->
+<h4>Experience</h4>
+
+<p>
+<b id="cvJob">Web Developer</b><br>
+<span id="cvCompany">Company Name</span><br>
+<span id="cvDuration">2022 - 2024</span>
+</p>
+
+<hr>
+
+<!-- Education -->
+<h4>Education</h4>
+
+<p>
+<b id="cvDegree">BS Computer Science</b><br>
+<span id="cvUniversity">University Name</span><br>
+<span id="cvYear">2024</span>
+</p>
+
+<hr>
+
+<!-- Projects -->
+<h4>Projects</h4>
+
+<p>
+<b id="cvProject">Project Name</b><br>
+<span id="cvProjectDesc">Project Description</span>
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- ================= RIGHT SIDE MAP ================= -->
+
+<div class="col-lg-3">
+
+<div class="card-box">
+
+<h5>Your Location</h5>
+
+<!-- Google map iframe -->
+<iframe class="map"
+src="https://maps.google.com/maps?q=lahore&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</div>
+
+</div>
+
+
+</div>
+</div>
+
+
+<!-- External JavaScript file -->
+<script src="script.js"></script>
+
+</body>
+</html>

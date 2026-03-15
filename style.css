@@ -1,0 +1,601 @@
+/* ===== BODY STYLE ===== */
+/* Page ka background color aur default font set karta hai */
+
+body{
+background:#eef2f7;
+font-family:'Segoe UI',sans-serif;
+}
+
+
+/* ===== HEADER DESIGN ===== */
+/* Top header bar ka background aur text color */
+
+.header{
+background:#1e3a8a;
+color:white;
+padding:15px 30px;
+}
+
+
+/* ===== CARD BOX ===== */
+/* Form aur map ke container ka design */
+
+.card-box{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+margin-bottom:20px;
+}
+
+
+/* ===== TEMPLATE ROW ===== */
+/* Template selection cards ko horizontal line me show karta hai */
+
+.template-row{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+
+/* ===== TEMPLATE CARD ===== */
+/* CV template preview card ka style */
+
+.template-card{
+background:white;
+border:2px solid #ddd;
+padding:10px;
+border-radius:6px;
+cursor:pointer;
+flex:1;
+text-align:center;
+}
+
+
+/* ===== ACTIVE TEMPLATE ===== */
+/* Selected template ka highlight */
+
+.template-card.active{
+border-color:#2563eb;
+background:#eff6ff;
+}
+
+
+/* ===== CV PREVIEW CARD ===== */
+/* CV preview box ka style */
+
+.cv-card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+
+/* ===== CV HEADER ===== */
+/* Image aur name ko row me align karta hai */
+
+.cv-header{
+display:flex;
+gap:20px;
+align-items:center;
+}
+
+
+/* ===== PROFILE IMAGE ===== */
+/* CV ke profile photo ka design */
+
+.cv-img{
+width:90px;
+height:90px;
+border-radius:50%;
+object-fit:cover;
+border:3px solid #2563eb;
+}
+
+
+/* ===== SKILLS STYLE ===== */
+/* Skills ko pill/badge style me show karta hai */
+
+.skills span{
+background:#2563eb;
+color:white;
+padding:5px 10px;
+border-radius:20px;
+font-size:12px;
+margin-right:5px;
+}
+
+
+/* ===== TEMPLATE COLORS ===== */
+/* Har template ke liye alag border color */
+
+.template1{
+border-left:6px solid #2563eb;
+}
+
+.template2{
+border-left:6px solid #16a34a;
+}
+
+.template3{
+border-left:6px solid #f59e0b;
+}
+
+.template4{
+border-left:6px solid #dc2626;
+}
+
+
+/* ===== GOOGLE MAP STYLE ===== */
+
+.map{
+width:100%;
+height:700px;
+border:0;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+
+/* ===== SKILLS BADGE IMPROVED ===== */
+
+.skills span{
+background:#2563eb;
+color:white;
+padding:6px 12px;
+border-radius:20px;
+font-size:12px;
+margin-right:5px;
+display:inline-block;
+margin-top:5px;
+}
+
+
+/* ===== CV HEADING STYLE ===== */
+
+.cv-card h5{
+margin-top:15px;
+font-weight:600;
+}
+
+
+/* ===== JOB TITLE STYLE ===== */
+
+.job{
+color:gray;
+font-size:14px;
+}
+
+
+/* ===== TEMPLATE IMAGE ===== */
+
+.template-card img{
+width:100%;
+border-radius:6px;
+margin-bottom:5px;
+}
+
+
+/* ===== TEMPLATE BACKGROUND COLORS ===== */
+
+.template2{
+border-left:6px solid #16a34a;
+background:#f0fdf4;
+}
+
+.template3{
+border-left:6px solid #f59e0b;
+background:#fffbeb;
+}
+
+.template4{
+border-left:6px solid #dc2626;
+background:#fef2f2;
+}
+
+
+/* ===== SKILL CHIP ===== */
+/* Skills input list me chip design */
+
+.skill-chip{
+background:#2563eb;
+color:white;
+padding:6px 12px;
+border-radius:20px;
+font-size:12px;
+margin:3px;
+display:inline-block;
+}
+
+
+/* ===== REMOVE ICON IN SKILL CHIP ===== */
+
+.skill-chip i{
+margin-left:5px;
+cursor:pointer;
+}
+
+
+/* ===== SKILLS LIST CONTAINER ===== */
+
+#skillsList{
+display:flex;
+flex-wrap:wrap;
+}
+
+
+/* ===== RESPONSIVE DESIGN ===== */
+/* Tablet aur mobile ke liye layout adjust */
+
+@media(max-width:992px){
+
+.template-row{
+flex-wrap:wrap;
+}
+
+.col-lg-3,
+.col-lg-6{
+margin-bottom:20px;
+}
+
+.cv-header{
+flex-direction:column;
+align-items:flex-start;
+}
+
+}
+
+
+/* ===== HEADER IMPROVED DESIGN ===== */
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#1e40af;
+color:white;
+padding:15px 30px;
+box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+
+/* ===== HEADER LEFT SIDE ===== */
+
+.header-left{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:18px;
+}
+
+
+/* ===== HEADER ICON ===== */
+
+.header-left i{
+font-size:22px;
+}
+
+
+/* ===== HEADER RIGHT TEXT ===== */
+
+.header-right{
+font-size:14px;
+opacity:0.9;
+}
+
+
+/* ===== CARD HOVER EFFECT ===== */
+
+.card-box{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card-box:hover{
+transform:translateY(-3px);
+}
+
+
+/* ===== TEMPLATE CARD HOVER EFFECT ===== */
+
+.template-card{
+background:white;
+border:2px solid #eee;
+padding:10px;
+border-radius:10px;
+cursor:pointer;
+flex:1;
+text-align:center;
+transition:0.3s;
+}
+
+.template-card:hover{
+transform:scale(1.05);
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+
+/* ===== CV PREVIEW HOVER ===== */
+
+.cv-card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.cv-card:hover{
+transform:scale(1.01);
+}
+
+
+/* ===== BUTTON STYLE ===== */
+
+.btn{
+border-radius:8px;
+font-weight:500;
+}
+
+
+/* ===== PRIMARY BUTTON ===== */
+
+.btn-primary{
+background:#2563eb;
+border:none;
+}
+
+
+/* ===== SUCCESS BUTTON ===== */
+
+.btn-success{
+background:#16a34a;
+border:none;
+}
+
+
+/* ===== DANGER BUTTON ===== */
+
+.btn-danger{
+background:#dc2626;
+border:none;
+}
+
+
+/* ===== BODY FONT CHANGE ===== */
+
+body{
+background:#eef2f7;
+font-family:'Poppins',sans-serif;
+}
+
+
+/* ===== CV LAYOUT ===== */
+
+.cv-layout{
+display:flex;
+}
+
+
+/* ===== LEFT SIDEBAR ===== */
+
+.cv-left{
+width:35%;
+background:#1e3a8a;
+color:white;
+padding:25px;
+text-align:center;
+border-radius:10px 0 0 10px;
+}
+
+
+/* ===== NAME STYLE ===== */
+
+.cv-left h3{
+margin-top:10px;
+font-weight:600;
+}
+
+
+/* ===== JOB TITLE STYLE ===== */
+
+.cv-left .job{
+font-size:14px;
+opacity:0.8;
+margin-bottom:15px;
+}
+
+
+/* ===== CONTACT TEXT ===== */
+
+.contact p{
+font-size:13px;
+margin:6px 0;
+}
+
+
+/* ===== RIGHT CONTENT ===== */
+
+.cv-right{
+width:65%;
+padding:25px;
+}
+
+
+/* ===== RIGHT SIDE HEADING ===== */
+
+.cv-right h4{
+font-weight:600;
+color:#1e3a8a;
+margin-bottom:10px;
+}
+
+
+/* ===== IMAGE STYLE ===== */
+
+.cv-img{
+width:100px;
+height:100px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid white;
+margin-bottom:10px;
+}
+
+
+/* ===== SKILLS STYLE (RIGHT SIDE) ===== */
+
+.skills span{
+background:white;
+color:#1e3a8a;
+padding:5px 12px;
+border-radius:20px;
+font-size:12px;
+margin:4px;
+display:inline-block;
+}
+
+
+/* ===== CV CARD DESIGN ===== */
+
+.cv-card{
+background:white;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+overflow:hidden;
+}
+
+
+/* ===== CARD HOVER ===== */
+
+.card-box{
+transition:0.3s;
+}
+
+.card-box:hover{
+transform:translateY(-5px);
+}
+
+
+/* ===== TEMPLATE SIDEBAR COLORS ===== */
+
+.template2 .cv-left{
+background:#16a34a;
+}
+
+.template3 .cv-left{
+background:#f59e0b;
+}
+
+.template4 .cv-left{
+background:#dc2626;
+}
+
+
+/* ===== RESPONSIVE LAYOUT ===== */
+
+@media(max-width:992px){
+
+.cv-layout {
+  display: flex;
+  width: 100%;
+}
+
+.cv-left {
+  width: 30%;
+  padding: 25px;
+}
+
+.cv-right{
+width:100%;
+border-radius:0;
+}
+
+}
+
+
+/* ===== TEMPLATE IMAGE SIZE ===== */
+
+.template-card img{
+height:80px;
+object-fit:cover;
+}
+
+
+/* ===== TEMPLATE TITLE ===== */
+
+.template-card p{
+font-size:12px;
+margin-top:5px;
+font-weight:500;
+}
+
+
+/* ===== LINE BETWEEN SECTIONS ===== */
+
+.cv-right hr{
+opacity:0.2;
+}
+
+
+/* ===== TEXT STYLE ===== */
+
+.cv-right p{
+font-size:14px;
+line-height:1.6;
+margin-bottom: 15px;
+}
+
+
+/* ===== LEFT SIDEBAR HEADING ===== */
+
+.cv-left h5{
+margin-top:20px;
+font-weight:600;
+}
+
+
+/* ===== SECTION HEADING DESIGN ===== */
+
+.cv-right h4 {
+font-weight: 600;
+color: #1e3a8a;
+margin-bottom: 10px;
+border-left: 4px solid #2563eb;
+padding-left: 8px;
+}
+
+
+/* ===== CONTACT ICON ===== */
+
+.contact i{
+margin-right:5px;
+color:#2563eb;
+}
+
+
+/* ===== TEMPLATE CARD POSITION ===== */
+
+.template-card{
+position:relative;
+}
+
+
+/* ===== SELECTED TEMPLATE ICON ===== */
+
+.template-card.active::after{
+content:"✔";
+position:absolute;
+top:5px;
+right:8px;
+background:#2563eb;
+color:white;
+border-radius:50%;
+padding:2px 6px;
+font-size:12px;
+}
